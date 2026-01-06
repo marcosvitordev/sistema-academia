@@ -116,6 +116,7 @@ python treinar.py
 
 ## 👨‍💻 Autor
 
-**Marcos Vitor**  
-Analista de Sistemas • Técnico em Informática  
-Apaixonado por tecnologia e desenvolvimento de sistemas 🚀
+**Marcos Vitor**
+**Rayssa Wechelly**
+**Jaqueline Alves**
+**Vitor Clesio**
